@@ -1,11 +1,11 @@
-import { Settings, User, Lock, Bell, CreditCard } from 'lucide-react';
+import { Settings as SettingsIcon, User, Lock, Bell, CreditCard } from 'lucide-react';
 
 export default function Settings() {
   return (
     <div className="space-y-6 animate-fade-in">
       <div className="glass-effect rounded-2xl p-8 border border-slate-700">
         <div className="flex items-center gap-3 mb-2">
-          <Settings className="w-8 h-8 text-gray-400" />
+          <SettingsIcon className="w-8 h-8 text-gray-400" />
           <h1 className="text-3xl font-bold">Settings</h1>
         </div>
         <p className="text-slate-400">Manage your account and preferences</p>
